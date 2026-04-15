@@ -1,0 +1,5 @@
+credentials/
+results/
+transcriptions/
+__pycache__/
+*.pyc
